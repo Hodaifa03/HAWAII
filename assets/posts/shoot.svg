@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000">
+  <rect width="1600" height="1000" fill="#ffffff"/>
+  <g fill="#b98bff" opacity="0.14">
+    <rect x="980" y="260" width="420" height="520" rx="90"/>
+  </g>
+  <g fill="none" stroke="#2b2140" stroke-opacity="0.16" stroke-width="10">
+    <circle cx="580" cy="520" r="240"/>
+    <circle cx="580" cy="520" r="160"/>
+    <path d="M580 340 V700"/>
+    <path d="M400 520 H760"/>
+  </g>
+  <text x="120" y="170" font-family="ui-serif, Georgia, serif" font-size="72" font-weight="800" fill="#2b2140">Photoshoot</text>
+  <text x="120" y="230" font-family="ui-sans-serif, system-ui" font-size="30" font-weight="750" fill="#6b5b85">pose e luce soft ✨</text>
+</svg>

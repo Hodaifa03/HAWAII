@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000">
+  <rect width="1600" height="1000" fill="#ffffff"/>
+  <g fill="#ffe08a" opacity="0.22"><circle cx="1180" cy="520" r="280"/></g>
+  <g fill="none" stroke="#2b2140" stroke-opacity="0.14" stroke-width="10">
+    <path d="M320 740 H820"/>
+    <path d="M420 740 V420 H720 V740"/>
+    <path d="M420 420 L570 300 L720 420"/>
+    <rect x="920" y="360" width="520" height="360" rx="80"/>
+  </g>
+  <text x="120" y="170" font-family="ui-serif, Georgia, serif" font-size="68" font-weight="800" fill="#2b2140">Cottage Witch</text>
+  <text x="120" y="230" font-family="ui-sans-serif, system-ui" font-size="28" font-weight="750" fill="#6b5b85">stoffa, dettagli, natura</text>
+</svg>

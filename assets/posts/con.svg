@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000">
+  <rect width="1600" height="1000" fill="#ffffff"/>
+  <g fill="#ffe08a" opacity="0.22">
+    <circle cx="520" cy="520" r="240"/>
+  </g>
+  <g fill="none" stroke="#2b2140" stroke-opacity="0.16" stroke-width="10">
+    <rect x="300" y="280" width="1000" height="460" rx="80"/>
+    <path d="M420 420h760"/>
+    <path d="M420 520h620"/>
+    <path d="M420 620h700"/>
+  </g>
+  <text x="120" y="170" font-family="ui-serif, Georgia, serif" font-size="72" font-weight="800" fill="#2b2140">Con report</text>
+  <text x="120" y="230" font-family="ui-sans-serif, system-ui" font-size="30" font-weight="750" fill="#6b5b85">cosa porto nello zaino 🧁</text>
+</svg>

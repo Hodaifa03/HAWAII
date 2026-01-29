@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000">
+  <rect width="1600" height="1000" fill="#ffffff"/>
+  <g fill="#ff6fb7" opacity="0.14"><circle cx="520" cy="520" r="260"/></g>
+  <g fill="none" stroke="#2b2140" stroke-opacity="0.14" stroke-width="10">
+    <path d="M520 300 L560 420 L700 420 L585 500 L630 640 L520 560 L410 640 L455 500 L340 420 L480 420 Z"/>
+    <rect x="840" y="340" width="520" height="340" rx="70"/>
+  </g>
+  <text x="120" y="170" font-family="ui-serif, Georgia, serif" font-size="68" font-weight="800" fill="#2b2140">Magical Girl</text>
+  <text x="120" y="230" font-family="ui-sans-serif, system-ui" font-size="28" font-weight="750" fill="#6b5b85">stelline, fiocchi, glitter</text>
+</svg>

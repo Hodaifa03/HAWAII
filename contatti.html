@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="it">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Contatti — MomoCos</title>
+  <meta name="description" content="Contatti e richieste collab (demo)." />
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <header>
+  <div class="container nav">
+    <a class="brand" href="index.html" aria-label="Home Cosplay Diary">
+      <span class="logo" aria-hidden="true">
+        <svg viewBox="0 0 24 24">
+          <path d="M12 2l2.4 5.2L20 9l-4 3.9.9 5.6L12 16.7 7.1 18.5l.9-5.6L4 9l5.6-1.8L12 2z"/>
+        </svg>
+      </span>
+      <span class="title">
+        <strong>MomoCos</strong>
+        <span>cosplayer · blog · kawaii vibes</span>
+      </span>
+    </a>
+
+    <nav class="navlinks" aria-label="Menu">
+      <a class="" href="index.html">Home</a><a class="" href="chi-sono.html">Chi sono</a><a class="" href="cosplay.html">Cosplay</a><a class="" href="blog.html">Blog</a><a class="active" href="contatti.html">Contatti</a>
+    </nav>
+  </div>
+</header>
+
+  <main class="container">
+    <div class="breadcrumb">
+      <a href="index.html">Home</a> <span>›</span> <span>Contatti</span>
+    </div>
+
+    <h2 class="section-title">Contatti</h2>
+    <p class="muted" style="margin-top:0">Sito statico: il form usa <em>mailto</em> ✉️</p>
+
+    <div class="split">
+      <section class="panel">
+        <h3 style="margin:0 0 8px">Collab / richieste</h3>
+        <div class="meta-line" style="margin-top:12px">
+          <a class="chip" href="mailto:hello@momocos.test?subject=Collab%20cosplay">✉️ hello@momocos.test</a>
+          <span class="chip">📸 shooting</span>
+          <span class="chip">🎀 wig/props</span>
+        </div>
+
+        <hr class="sep" />
+
+        <form class="form" action="mailto:hello@momocos.test" method="post" enctype="text/plain">
+          <div>
+            <label for="nome">Nome</label>
+            <input id="nome" name="Nome" placeholder="Es. Studio / brand" />
+          </div>
+          <div>
+            <label for="tema">Tema</label>
+            <input id="tema" name="Tema" placeholder="Es. shooting / evento / collab" />
+          </div>
+          <div>
+            <label for="messaggio">Messaggio</label>
+            <textarea id="messaggio" name="Messaggio" placeholder="Scrivi qui..."></textarea>
+          </div>
+          <button class="btn primary" type="submit">Apri email →</button>
+        </form>
+      </section>
+
+      <aside class="panel">
+        <h3 style="margin:0 0 8px">Social (demo)</h3>
+        <p class="muted" style="margin-top:0">
+          IG/TikTok: <strong>@momocos</strong><br/>
+          YouTube: <strong>MomoCos</strong><br/>
+          Eventi: Roma / fiere (demo)
+        </p>
+        <hr class="sep" />
+        <div class="pill">Reminder</div>
+        <p class="muted" style="margin-top:10px">Chiedi sempre permessi per foto e tag ❤️</p>
+      </aside>
+    </div>
+  </main>
+
+  <footer>
+  <div class="container">
+    <div class="small">
+      <strong>MomoCos</strong> (demo) · IG/TikTok: @momocos ·
+      <a href="mailto:hello@momocos.test">hello@momocos.test</a>
+    </div>
+    <div class="small" style="margin-top:8px">
+      © 2026 MomoCos. Sito demo per esercitazione (HTML statico).
+    </div>
+  </div>
+</footer>
+</body>
+</html>
